@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wavy Animation</title>
+
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background: #f1eded;
+        }
+
+        .box {
+            width: 400px;
+            height: 200px;
+            border: 2px solid black;
+            position: relative;
+            overflow: hidden;
+    
+        }
+
+        .circle {
+            width: 50px;
+            height: 50px;
+            background: red;
+            box-shadow: #331616;
+            border-radius: 60%;
+            position: absolute;
+            left: 10%;
+            top: 75px;
+            animation: waveMove 3s infinite linear;
+        }
+
+        @keyframes waveMove {
+            0% {
+                transform: translate(0px, 0px);
+            }
+
+            25% {
+                transform: translate(60px, -30px);
+            }
+
+            50% {
+                transform: translate(120px, 0px);
+            }
+
+            75% {
+                transform: translate(180px, 30px);
+            }
+
+            100% {
+                transform: translate(240px, 0px);
+            }
+
+            120% {
+                transform: translate(260px, 0px);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="box">
+        <div class="circle"></div>
+    </div>
+
+</body>
+
+</html>

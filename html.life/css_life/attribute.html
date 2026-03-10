@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        p[class |='subcontent'] {
+            background-color: pink;
+        }
+
+        p[lang |="eng"] {
+            background-color: aquamarine;
+        }
+
+        label[input="text"] {
+            background-color: pink;
+        }
+
+
+        a[href^="https"] {
+            color: blue;
+        }
+
+
+        a[href*="sat"] {
+            color: antiquewhite;
+        }
+    </style>
+</head>
+
+<body>
+
+    <a href="https://www.ktm.com"> ktm</a>
+    <a href="http://www.satish.i"> satttttt</a>
+    <a href="https://www.swiggy.com"> swiggy</a>
+    <p class="para subcontent-items" lang="eng-us"> dheeraj</p>
+    <p class="para" lang="eng"> satish</p>
+
+    <form>
+        <label for=""> user name</label>
+        <input type="text">
+        <label for="">email:</label>
+        <input type="email">
+        <input type="submit">
+    </form>
+</body>
+
+</html>

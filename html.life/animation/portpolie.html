@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Layout</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            display: flex;
+            background: url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e") no-repeat center center/cover;
+            min-height: 100vh;
+            color: white;
+        }
+
+        /* DARK OVERLAY */
+        body::before {
+            content: "";
+            position: fixed;
+            inset: 0;
+            background: rgba(110, 67, 67, 0.7);
+            z-index: -1;
+        }
+
+        /* SIDEBAR */
+        .sidebar {
+            width: 260px;
+            background: #78c74a;
+            min-height: 100vh;
+            padding: 30px 20px;
+            text-align: center;
+        }
+
+        .sidebar img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 15px;
+        }
+
+        .sidebar h2 {
+            margin-bottom: 25px;
+        }
+
+        .sidebar ul {
+            list-style: none;
+        }
+
+        .sidebar ul li {
+            padding: 12px;
+            border-top: 1px solid rgba(255, 255, 255, 0.3);
+            cursor: pointer;
+        }
+
+        .sidebar ul li:hover {
+            background: rgba(255, 255, 255, 0.2);
+        }
+
+        /* MAIN CONTENT */
+        .main {
+            flex: 1;
+            padding: 50px;
+        }
+
+        /* SECTION TITLE */
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .section-title h2 {
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+
+        /* ABOUT SECTION */
+        .about {
+            display: flex;
+            gap: 30px;
+            margin-bottom: 80px;
+        }
+
+        .about img {
+            width: 350px;
+            border-radius: 10px;
+        }
+
+        .about-content {
+            max-width: 500px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 8px 15px;
+            background: #2d2a2a;
+            color: white;
+            text-decoration: none;
+            border-radius: 4px;
+        }
+
+        /* SKILLS GRID */
+        .skills {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin-bottom: 80px;
+        }
+
+        .skill-box {
+            background: rgba(255, 255, 255, 0.08);
+            padding: 30px;
+            border-radius: 8px;
+        }
+
+        /* WORK GRID */
+        .work {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .work img {
+            width: 100%;
+            border-radius: 10px;
+            height: 220px;
+            object-fit: cover;
+            transition: 0.3s;
+        }
+
+        .work img:hover {
+            transform: scale(1.05);
+        }
+
+        /* RESPONSIVE */
+        @media(max-width:900px) {
+            body {
+                flex-direction: column;
+            }
+
+            .sidebar {
+                width: 100%;
+                min-height: auto;
+            }
+
+            .about {
+                flex-direction: column;
+            }
+
+            .skills,
+            .work {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="sidebar">
+        <img src="1.jpeg">
+        <h2>Reflux Me</h2>
+        <ul>
+            <li>About Me</li>
+            <li>What I'm good at</li>
+            <li>My Work</li>
+            <li>Contact Me</li>
+        </ul>
+    </div>
+
+    <div class="main">
+
+        <!-- ABOUT -->
+        <div class="section-title">
+            <h2>About Me</h2>
+            <p>This is a Bootstrap CSS template style layout recreated using HTML & CSS.</p>
+        </div>
+
+        <div class="about">
+            <img
+                src="https://plus.unsplash.com/premium_photo-1770738995107-b95b9f80520f?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D">
+            <div class="about-content">
+                <h3>Reflux HTML CSS Template</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                    Architecto saepe explicabo magni quasi.</p>
+                <a href="#" class="btn">READ MORE</a>
+            </div>
+        </div>
+
+        <!-- SKILLS -->
+        <div class="section-title">
+            <h2>What I'm good at?</h2>
+        </div>
+
+        <div class="skills">
+            <div class="skill-box">
+                <h3>HTML5 & CSS3</h3>
+                <p>Clean modern layout and responsive design.</p>
+            </div>
+
+            <div class="skill-box">
+                <h3>Creative Ideas</h3>
+                <p>Fresh and innovative project thinking.</p>
+            </div>
+
+            <div class="skill-box">
+                <h3>Easy Customize</h3>
+                <p>Simple structure and flexible code.</p>
+            </div>
+
+            <div class="skill-box">
+                <h3>Admin Dashboard</h3>
+                <p>Modern UI with clear visual hierarchy.</p>
+            </div>
+        </div>
+
+        <!-- WORK -->
+        <div class="section-title">
+            <h2>My Work</h2>
+        </div>
+
+        <div class="work">
+            <div class="work">
+                <img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7?q=80&w=800" loading="lazy">
+                <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=800" loading="lazy">
+                <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=800" loading="lazy">
+                <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?q=80&w=800" loading="lazy">
+                <img src="https://images.unsplash.com/photo-1531497865144-0464ef8fb9a9?q=80&w=800" loading="lazy">
+                <img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?q=80&w=800" loading="lazy">
+                <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=800" loading="lazy">
+                <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?q=80&w=800" loading="lazy">
+                <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?q=80&w=800" loading="lazy">
+                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=800" loading="lazy">
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>

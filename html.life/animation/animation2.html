@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+
+        .container {
+            width: 400px;
+            height: 400px;
+            background-color: greenyellow;
+        }
+
+        .spin{
+            width: 150px;
+            height: 150px;
+            background-color: red;
+            animation-name: slide;
+            /*animation-delay: 1s;*/
+            animation-duration: 1s;
+           /* animation-timing-function: cubic-bezier(0.94, -0.40, 0, 1.11);*/
+            animation-iteration-count: infinite;
+        
+            /*animation-fill-mode: alternate reverse; */
+            animation-fill-mode:forwards;
+            
+            animation-name: slide;
+        }
+
+        body {
+            /*background-color: aqua;*/
+            align-items: center;
+            width: 100vh;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+
+
+
+
+        }
+        /**@keyframes slide {
+
+            0% {
+                transform: translate(0px);
+            }
+
+            50% {
+                transform: translate(250px);
+            }
+             100% {
+                transform: translate(4000px);
+            }
+        }*/
+        @keyframes xyz {
+
+            0% {
+                transform: translate(0px,0px);
+            }
+
+            25% {
+                transform: translate(250px,0px);
+            }
+             50% {
+                transform: translate(250px,250px);
+            }
+
+            75% {
+                transform: translate(0px,250px);
+            }
+
+            100% {
+                transform: translate(0px,0px);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container" id="box3">
+        <div class="spin"></div>
+    </div>
+</body>
+
+</html>

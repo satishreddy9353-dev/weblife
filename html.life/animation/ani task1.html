@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Star Orbit</title>
+
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            background: black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+        }
+
+        /* Solar System Container */
+        .solar-system {
+            position: relative;
+            width: 500px;
+            height: 500px;
+        }
+
+        /* Sun */
+        .sun {
+            width: 200px;
+            height: 200px;
+            background: radial-gradient(circle, #ffd700, #ff9900);
+            background: url(background: url("https://www.nasa.gov/sites/default/files/thumbnails/image/stsci-h-p2001a-f-3840x2160.png") no-repeat center center fixed;
+            background-size: cover;
+            );
+            border-radius: 50%;
+            box-shadow: 0 0 60px #ffcc00;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        /* Orbit Ring */
+        .star-orbit {
+            position: absolute;
+            width: 400px;
+            height: 400px;
+            border: 1px dashed white;
+            /* circular line format */
+            border-radius: 50%;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            animation: rotateStars 20s linear infinite;
+        }
+
+        /* Star */
+        .star {
+            position: absolute;
+            width: 15px;
+            height: 15px;
+            background: white;
+            border-radius: 50%;
+            top: -7px;
+            left: 50%;
+            transform: translateX(-50%);
+            box-shadow: 0 0 10px white;
+        }
+
+        /* Rotation Animation */
+        @keyframes rotateStars {
+            from {
+                transform: translate(-50%, -50%) rotate(0deg);
+            }
+
+            to {
+                transform: translate(-50%, -50%) rotate(360deg);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="solar-system">
+
+        <div class="sun"></div>
+
+        <div class="star-orbit">
+            <div class="star"></div>
+        </div>
+
+    </div>
+
+</body>
+
+</html>

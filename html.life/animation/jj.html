@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TEJAS H G</title>
+    <link rel="icon" href="th.ico" type="image/x-icon" />
+
+    <style>
+        /* ============================= */
+        /* ===== YOUR style.css ========= */
+        /* ============================= */
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #111;
+            color: white;
+        }
+
+        .container {
+            display: flex;
+            height: 100vh;
+        }
+
+        .left {
+            width: 30%;
+            background: #1a1a1a;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .profile-img {
+            width: 150px;
+            border-radius: 50%;
+        }
+
+        .nav {
+            margin-top: 30px;
+        }
+
+        .nav a {
+            display: block;
+            padding: 10px;
+            color: white;
+            text-decoration: none;
+        }
+
+        .nav a:hover {
+            background: #333;
+        }
+
+        .right {
+            width: 70%;
+            padding: 40px;
+        }
+
+        .section {
+            display: none;
+        }
+
+        .section.active {
+            display: block;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="left">
+            <img src="tejas.jpeg" class="profile-img" alt="profile">
+
+            <div class="nav">
+                <a href="#" data-target="home">HOME</a>
+                <a href="#" data-target="about">ABOUT</a>
+                <a href="#" data-target="projects">PROJECTS</a>
+                <a href="#" data-target="contact">CONTACT</a>
+            </div>
+        </div>
+
+        <div class="right">
+
+            <div id="home" class="section active">
+                <h1>Welcome</h1>
+                <p>This is my portfolio website.</p>
+            </div>
+
+            <div id="about" class="section">
+                <h1>About Me</h1>
+                <p>Information about me.</p>
+            </div>
+
+            <div id="projects" class="section">
+                <h1>Projects</h1>
+                <p>My projects will be shown here.</p>
+            </div>
+
+            <div id="contact" class="section">
+                <h1>Contact</h1>
+                <p>Email: example@email.com</p>
+            </div>
+
+        </div>
+    </div>
+
+    <script>
+
+        /* ============================= */
+        /* ===== YOUR script.js ========= */
+        /* ============================= */
+
+        const links = document.querySelectorAll(".nav a");
+        const sections = document.querySelectorAll(".section");
+
+        links.forEach(link => {
+            link.addEventListener("click", function (e) {
+                e.preventDefault();
+
+                const target = this.getAttribute("data-target");
+
+                sections.forEach(section => {
+                    section.classList.remove("active");
+                });
+
+                document.getElementById(target).classList.add("active");
+            });
+        });
+
+    </script>
+
+</body>
+
+</html>

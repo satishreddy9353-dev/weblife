@@ -1,0 +1,76 @@
+
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Circle Rotation</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        /* Big Circle */
+        .container {
+            width: 400px;
+            height: 400px;
+            background-color: greenyellow;
+            border-radius: 50%;
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* Small Circle */
+        .orbit {
+            width: 100px;
+            height: 100px;
+            background-color: red;
+            border-radius: 50%;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translatey(300px);
+            transform: rotate(100px);
+            animation: rotateAround 3s infinite;
+        }
+
+        /* Rotation Animation */
+         @keyframes rotateAround {
+            0% {
+                transform: rotate(0deg) translateY(300px) rotate(360deg);
+            }
+
+            100% {
+                transform: rotate(360deg) translatey(100px) rotate(360deg);
+            }
+        }
+
+        @keyframes orbit {
+            from {
+                transform: rotate(-0deg);
+            }
+
+            to {
+                transform: rotate(360deg);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="orbit"></div>
+    </div>
+</body>
+
+</html>

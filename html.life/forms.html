@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <form align="center">
+        <fieldset>
+            <legend> <b>feedback form</b> </legend>
+
+            <label>user name :</label>
+            <input type="text" required name="u_name" minlength="5" maxlength="10"><br><br>
+            <label>email :</label>
+            <input type="email" name="u_email" placeholder="enter the email id"><br><br>
+            <label>age :</label>
+            <input type="number" name="u_age"><br><br>
+            <label> gender :</label><br><br>
+            <input type="radio" name="gender" name="u_gen" value="male">
+            <label>male</label>
+            <input type="radio" name="gender" value="female">
+            <label>female</label>
+            <input type="radio" name="gender" value="ot">
+            <label>others</label><br><br>
+
+            <label> skill set :</label><br><br>
+            <input type="checkbox">
+            <label>HTML</label>
+            <input type="checkbox">
+            <label>CSS</label>
+            <input type="checkbox">
+            <label>Java Script</label><br><br>
+
+            <input type="hidden"><br><br name="userid" value="12345">
+
+            <label>ph.no :</label>
+            <input type="tel" minlength="10" maxlength="10"><br><br>
+            <label>Resume :</label>
+            <input type="file"><br><br>
+            <label>password:</label>
+            <input type="password"><br><br>
+            <label>DOB</label>
+            <input type="date"><br><br>
+            <label>color option :</label>
+            <input type="color"><br><br>
+            <!-- 1.for==label for=
+        2.id==input -->
+            <label for="name">age :</label>
+            <input type="number" id="name"><br><br>
+
+            <!-- name:** to build relation ship to label and name used in radio and checkbox
+         **to send data for backebd as key value or refrerence value -->
+
+            <!-- value=** to set the initial value in input field
+          **send the data  to backend as refernce key -->
+
+            <!-- readonly=**we can not able to edit -->
+
+            <!-- placeholder=**for more readability -->
+
+            <!-- text area attribute -->
+
+            <!-- <input type="image" src="https://tse4.mm.bing.net/th/id/OIP.KRBjwVto_lH6rVqsQoTsAQAAAA?pid=Api&P=0&h=180"> -->
+
+            <!-- select element -->
+            <label>skill :</label>
+            <select>
+                <option value=" none" disabled selected>select</option>
+
+                <option value="html">html</option>
+                <option value="js">js</option>
+                <option value="py">python</option>
+                <option value="css">css</option><br><br>
+
+
+            </select>
+            <textarea placeholder="feedback" rows="10" cols="10"></textarea><br><br>
+            <input type="submit">
+        </fieldset>
+    </form>
+</body>
+
+</html>
